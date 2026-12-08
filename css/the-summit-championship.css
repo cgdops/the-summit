@@ -240,11 +240,24 @@ a {
 
 .section.dark {
   background-color: var(--black);
-  background-image: linear-gradient(180deg, var(--white), #000 22%);
+  background-image: none;
+}
+
+.section.dark .centered-heading {
+  color: var(--yellow);
 }
 
 .section.light {
   background-image: none;
+}
+
+.section.light .team-card,
+.section.light .team-member-name {
+  color: var(--black);
+}
+
+.section.light .team-member-position {
+  color: #856400;
 }
 
 .section.judge {
@@ -2350,7 +2363,7 @@ a {
 }
 
 .paragraph-11.dark {
-  color: #686868;
+  color: #ccc;
 }
 
 .team-grid--staff {
@@ -3501,7 +3514,7 @@ a {
   }
 
   .section.dark {
-    background-image: linear-gradient(180deg, var(--white), #000 8%);
+    background-image: none;
     padding-top: 0;
   }
 
@@ -4252,6 +4265,124 @@ a {
 
   .bachata-foundation-details {
     grid-template-columns: 1fr;
+  }
+}
+
+.criteria-visual-card {
+  background-color: #0e0e0e;
+  border: 1px solid #2b2b2b;
+  border-top: 4px solid var(--yellow);
+  border-radius: 12px;
+  padding: 24px 22px;
+  margin: 18px 0 24px;
+  color: var(--white);
+  font-family: Lato, sans-serif;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+}
+
+.criteria-visual-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.criteria-visual-eyebrow {
+  color: var(--yellow);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.criteria-visual-title {
+  color: var(--white);
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.criteria-visual-chart-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.criteria-donut {
+  width: 176px;
+  height: 176px;
+  max-width: 100%;
+  display: block;
+}
+
+.criteria-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.criteria-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.criteria-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.criteria-bar-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #f3f3f3;
+  font-weight: 600;
+}
+
+.criteria-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.criteria-bar-pct {
+  color: var(--yellow);
+  font-weight: 900;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.criteria-bar-track {
+  width: 100%;
+  height: 7px;
+  background-color: #242424;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.criteria-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+@media screen and (max-width: 479px) {
+  .criteria-visual-card {
+    padding: 18px 14px;
+  }
+
+  .criteria-donut {
+    width: 156px;
+    height: 156px;
+  }
+
+  .criteria-bar-meta {
+    font-size: 12px;
   }
 }
 
